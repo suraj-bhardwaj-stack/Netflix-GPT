@@ -38,7 +38,7 @@ const GptSearchBar = () =>{
         const getAllMovie = await Promise.all(gptPromise)
         dispatch(showSearchResult({movieName :searchResult , movieResult : getAllMovie}))
         
-        console.log(getAllMovie);
+        
         
 
         
@@ -63,7 +63,7 @@ const GptSearchBar = () =>{
         e.preventDefault()
         gptSearchResult()
 
-        console.log(gptSearchResult());
+        
         
     }
     return(
